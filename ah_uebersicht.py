@@ -159,7 +159,7 @@ def load_feed():
 
 
 def load_reagents():
-    text = (ADDONS / "NaowhForever_Professions" / "Data" / "RecipeReagents.lua").read_text(encoding="utf-8")
+    text = (ADDONS / "NaowhForever_ProfessionsData" / "RecipeReagents.lua").read_text(encoding="utf-8")
     out = {}
     for spell, body in re.findall(r"\[(\d+)\]\s*=\s*\{([^}]*)\}", text):
         nums = [int(x) for x in re.findall(r"\d+", body.split("made")[0])]
